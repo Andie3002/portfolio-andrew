@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Andrew Philip Shallangwa| Portfolio</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <div class="home-container">
+
+        <nav class="navbar">
+            <h2 class="logo">Andrew</h2>
+            <div class="nav-links">
+                <a href="/">Home</a>
+                <a href="/projects">Projects</a>
+                <a href="/contact">Contact</a>
+            </div>
+        </nav>
+
+        <section class="hero">
+            <img src="{{ url_for('static', filename='images/profile.jpg') }}" class="profile-img">
+
+            <h1>Hi, I’m Andrew Philip Shallangwa👋</h1>
+            <p>Python & Web Developer</p>
+
+            <div class="buttons">
+                <a href="/projects" class="btn primary">View Projects</a>
+                <a href="/contact" class="btn secondary">Contact Me</a>
+            </div>
+            <div class="buttons">
+                <a href="/" class="btn primary">Home</a>
+                <a href="/projects" class="btn secondary">Projects</a>
+                <a href="/contact" class="btn secondary">Contact</a>
+            </div>
+        </section>
+
+    </div>
+
+</body>
+
+</html>

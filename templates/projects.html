@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Projects</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <nav>
+        <div class="nav-container">
+            <div class="logo">Andrew.dev</div>
+            <div>
+                <a href="/">Home</a>
+                <a href="/projects">Projects</a>
+                <a href="/contact">Contact</a>
+                <button id="darkModeToggle" class="dark-btn">🌙</button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <h2>Projects</h2>
+
+        <div class="project-card">
+            <h3>🎟 Ticket Generator</h3>
+            <p>
+                A web app that generates event tickets with QR codes
+                using Python and Flask.
+            </p>
+        </div>
+
+        <div class="project-card">
+            <h3>🐍 Snake Game</h3>
+            <p>
+                A classic snake game built with Python to improve
+                logic and problem-solving skills.
+            </p>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='theme.js') }}"></script>
+</body>
+
+</html>
